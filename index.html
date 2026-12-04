@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0907">
+  <meta name="description" content="The Half Rupee 1947 by KĀLA Atelier — a modern heirloom shaped by the story of a nation.">
+  <title>KĀLA Atelier — Half Rupee, 1947</title>
+  <link rel="preload" as="image" href="./assets/frames/frames_24fps/frame_000001.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="KĀLA Atelier home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span class="brand-name">KĀLA</span>
+      <span class="brand-note">ATELIER / INDIA</span>
+    </a>
+    <nav class="site-links" id="siteLinks" aria-label="Main navigation">
+      <a href="#story">The story</a>
+      <a href="#details">The details</a>
+      <a class="nav-appointment" href="#enquire">Private viewing <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteLinks">
+      <span>Menu</span><i aria-hidden="true"></i>
+    </button>
+  </header>
+
+  <main>
+    <section class="frame-sequence" id="top" aria-label="The Half Rupee watch, revealed as you scroll">
+      <div class="sequence-pin">
+        <canvas class="watch-canvas" id="watchCanvas" role="img" aria-label="A silver watch with a half-rupee dial is revealed through a sequence of frames">
+          <img src="./assets/frames/frames_24fps/frame_000001.jpg" alt="Silver timepiece with a black leather strap and an Indian half-rupee dial">
+        </canvas>
+        <div class="scene-shade" aria-hidden="true"></div>
+        <div class="scene-grain" aria-hidden="true"></div>
+        <div class="hero-copy" id="heroIntro">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A modern heirloom <span class="eyebrow-divider">/</span> 1947</p>
+          <h1>Time<br><em>remembers.</em></h1>
+          <p class="hero-description">A half rupee. A turning point. A story, carried forward in silver.</p>
+          <a class="button button-light" href="#story">Discover the story <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="chapter-copy" aria-live="polite">
+          <p class="eyebrow" id="chapterLabel">01 / THE ORIGIN</p>
+          <p class="chapter-line" id="chapterLine">A small coin, holding a great deal of history.</p>
+        </div>
+        <div class="scroll-cue"><span class="scroll-cue-line" aria-hidden="true"></span><span>Scroll to unfold</span></div>
+        <div class="frame-readout" aria-hidden="true">
+          <span id="frameNumber">001</span><span class="readout-divider">/</span><span>240</span>
+          <span class="readout-caption">A story in motion</span>
+          <span class="readout-track"><i id="progressFill"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="section-kicker"><span>01</span><i></i><span>A mark in time</span></div>
+      <div class="story-grid">
+        <h2>One coin.<br><em>One moment.</em><br>A thousand meanings.</h2>
+        <div class="story-copy">
+          <p class="story-lead">Some objects outlive their purpose. They become a way to remember.</p>
+          <p>The Half Rupee 1947 takes its cue from a coin that speaks to a defining year. Roman numerals frame the dial; a sculpted emblem and the date sit at its heart. Familiar forms, given a new life on the wrist.</p>
+          <a class="text-link" href="#details">Look closer <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="coin-seal" aria-hidden="true"><span class="seal-top">KĀLA ATELIER</span><span class="seal-year">1947</span><span class="seal-bottom">HALF RUPEE · INDIA</span></div>
+      <div class="story-footnote"><span>01</span><span>THE HALF RUPEE / INDIA</span></div>
+    </section>
+
+    <section class="detail-section" id="details">
+      <div class="detail-image">
+        <img src="./assets/frames/frames_24fps/frame_000120.jpg" alt="The watch shown in an exploded arrangement, revealing its layered case and movement" loading="lazy">
+        <span class="image-caption">A closer look at the layers</span>
+      </div>
+      <div class="detail-copy">
+        <div class="section-kicker section-kicker-light"><span>02</span><i></i><span>Made to be remembered</span></div>
+        <h2>Every layer<br>has a reason.</h2>
+        <p class="detail-intro">The silhouette is only the beginning. Beneath the domed crystal, each element draws the eye back to the story on the dial.</p>
+        <div class="detail-list">
+          <div><span>01</span><p><b>The dial</b><small>Roman numerals around a heritage motif</small></p></div>
+          <div><span>02</span><p><b>The case</b><small>Polished silver tone with a coin-edge profile</small></p></div>
+          <div><span>03</span><p><b>The strap</b><small>Black leather, finished with a deep grain</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signature-section">
+      <div class="signature-heading">
+        <div class="section-kicker"><span>03</span><i></i><span>A singular signature</span></div>
+        <h2>Heritage,<br>made present.</h2>
+        <p>Not a replica of the past. A reminder to bring its meaning with you.</p>
+      </div>
+      <div class="signature-grid">
+        <article><span class="signature-index">1947</span><div class="signature-rule"></div><h3>A year remembered</h3><p>Set into the dial as a quiet signature of the moment that inspired it.</p></article>
+        <article><span class="signature-index">01 / 01</span><div class="signature-rule"></div><h3>Made to be kept</h3><p>A considered balance of polished metal, intricate relief and dark leather.</p></article>
+      </div>
+    </section>
+
+    <section class="closing-section" id="enquire">
+      <p class="closing-overline"><span></span> KĀLA ATELIER <span>/</span> THE 1947 COLLECTION</p>
+      <h2>Make time<br><em>your own.</em></h2>
+      <p class="closing-description">The Half Rupee 1947. A story worth carrying.</p>
+      <a class="button button-outline" href="#top">Return to the beginning <span aria-hidden="true">↑</span></a>
+      <span class="closing-watermark" aria-hidden="true">K</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">KĀLA <span>ATELIER</span></a>
+    <span>TIME, HELD IN MEMORY.</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
